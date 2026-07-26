@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# Local build products
+build/
+DerivedData/
+*.profraw
