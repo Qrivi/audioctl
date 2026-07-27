@@ -3,6 +3,19 @@
 `audioctl` is a dependency-free Swift command-line interface for inspecting and
 configuring macOS CoreAudio devices.
 
+## Installation
+
+Install audioctl from the Homebrew tap:
+
+```sh
+brew install qrivi/tap/audioctl
+```
+
+Prebuilt Apple Silicon and Intel archives are also available from
+[GitHub Releases](https://github.com/Qrivi/audioctl/releases).
+
+## Development
+
 Build the Xcode project:
 
 ```sh

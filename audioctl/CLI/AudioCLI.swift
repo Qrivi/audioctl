@@ -126,7 +126,8 @@ struct AudioCLI {
       guard arguments.count == 1 else {
         throw CLIError.usage("The version command takes no arguments.")
       }
-      Swift.print("audioctl 0.1.0")
+      let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
+      Swift.print("audioctl \(version ?? "unknown")")
       return
     }
 
